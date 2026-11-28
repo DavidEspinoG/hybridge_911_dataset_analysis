@@ -1,2 +1,4 @@
 venv
 .DS_STORE
+.ipynb_checkpoints
+modelo_pipeline.pkl
